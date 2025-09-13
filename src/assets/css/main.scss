@@ -1,0 +1,98 @@
+@import url('./fonts.scss');
+
+/* Светлая тема */
+body[data-theme="light"] {
+  --body: #bababa;
+  --color: #000;
+  --header-bg: #f8f8f8;
+  --button-bg: #fff;
+  --basket-color: #000;
+  --header-title: #005bff;
+  --button-lang: #005bff;
+}
+
+/* Тёмная тема */
+body[data-theme="dark"] {
+  --body: #000;
+  --color: #000;
+  --header-bg: #1f1f1f;
+  --button-bg: #333;
+  --basket-color: #fff;
+  --header-title: #f1e9e9;
+  --button-lang: #3f3e3e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-y: scroll; // скроллбар всегда есть, даже если мало контента
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--body);
+  color: var(--color);
+  font-family: 'Montserrat';
+  transition: background 0.3s, color 0.3s;
+}
+
+.container {
+  max-width: 1920px;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  border: none;
+  outline: none;
+  color: inherit;
+  background: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+.loader {
+  height: 80dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+button,
+a {
+  user-select: none; /* нельзя выделять текст */
+  pointer-events: auto; /* клики остаются */
+}
+
+h1:focus,
+h2:focus,
+h3:focus {
+  outline: none;
+}

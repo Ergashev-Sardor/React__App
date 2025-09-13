@@ -1,0 +1,19 @@
+.products {
+  padding: 130px 20px 40px; // отступ сверху и по бокам
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 24px; // пространство между карточками
+  max-width: 1200px; // ограничение ширины
+  margin: 0 auto; // центрирование
+}
+
+.error,
+.loading,
+.empty {
+  display: flex;
+  justify-content: center;
+  margin-top: 300px;
+  font-size: 20px;
+  font-weight: 500;
+  color: #555;
+}
